@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-一个 Claude Code Skill，用于把用户的出图意图转换成生产级的 **GPT-Image2 / gpt-image-2 提示词**。基于 [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) 风格库整理而成，覆盖海报、信息图、UI 截图、商品、品牌、插画、角色、场景、文档等多个模板类别和风格标签。
+一个 Claude Code / CodeX Skill，用于把用户的出图意图转换成生产级的 **GPT-Image2 / gpt-image-2 提示词**。基于 [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) 风格库整理而成，覆盖海报、信息图、UI 截图、商品、品牌、插画、角色、场景、文档等多个模板类别和风格标签。
 
 > **这个 skill 只产出 prompt，不调用任何图像生成 API。** 要真正出图，请配合一个独立的图像生成 skill（如 `gpt-image-2`）使用。
 
@@ -16,9 +16,9 @@
 
 ## 安装
 
-### 方式一：在 Claude Code 中直接安装（推荐）
+### 方式一：在 Claude Code / CodeX 中直接安装（推荐）
 
-打开 Claude Code，直接说：
+打开 Claude Code 或 CodeX，直接说：
 
 ```
 帮我安装这个 skill https://github.com/AngChow/gpt-image-2-style-library.git
@@ -29,14 +29,18 @@ Claude 会自动完成克隆与注册。
 ### 方式二：手动安装
 
 ```bash
+# Claude Code
 git clone https://github.com/AngChow/gpt-image-2-style-library.git ~/.claude/skills/gpt-image-2-style-library
+
+# CodeX
+git clone https://github.com/AngChow/gpt-image-2-style-library.git ~/.codex/skills/gpt-image-2-style-library
 ```
 
-Claude Code 下次启动时会自动识别该目录为可用 Skill。
+Claude Code / CodeX 下次启动时会自动识别该目录为可用 Skill。
 
 ## 使用方法
 
-在 Claude Code 中显式调用，或在对话中描述你的出图需求即可触发：
+在 Claude Code / CodeX 中显式调用，或在对话中描述你的出图需求即可触发：
 
 ```
 用 gpt-image-2-style-library 技能生成城市生命系统图谱
